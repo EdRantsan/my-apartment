@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#27272A" />
+  <!-- Minimal architectural floorplan glyph -->
+  <path
+    d="M7 7H25V25H7V7Z"
+    fill="none"
+    stroke="#FAF8F3"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M7 15H17V7M17 15V25M17 19H21"
+    fill="none"
+    stroke="#FAF8F3"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="21.5" cy="11.5" r="1.6" fill="#D97706" />
+</svg>
