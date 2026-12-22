@@ -247,7 +247,7 @@ const SHELL_LAYERS: ReadonlyArray<{
 
 /**
  * Photorealistic 1:1 3D model of IKEA VOLLERSLEV Dark Blue high-pile shaggy rug (904.925.74, 195 x 133 x 2.8 cm):
- * - Real seamless shag photograph extracted from the user's own living room (`vollerslev-navy.webp`)
+ * - Seamless dark-blue shag pile photograph (`vollerslev-navy.webp`)
  * - Softly beveled organically-fringed base pile cushion (0..1.5 cm) over dark non-slip latex backing
  * - 5 stacked alpha-cutout 3D shell-fur pile layers (1.55..2.72 cm) with AO depth shading and
  *   fluffy irregular shag edges — looks plush in real-time WebGL and 4K WebGPU Path-Tracing

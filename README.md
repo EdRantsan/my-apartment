@@ -1,12 +1,14 @@
 # WebApartment
 
-Interactive 2D/3D apartment floorplan and interior visualization app with CAD-accurate dimensions (`1 unit = 1 cm`), realistic materials and furniture, First-Person **Walk Mode 2.0** with a 1:1 courtyard neighborhood exterior, and a lazy-loaded `2K/4K` WebGPU Path-Tracer with Intel Open Image Denoise (OIDN).
+Interactive 2D/3D apartment floorplan and interior visualization app with CAD-accurate dimensions (`1 unit = 1 cm`), realistic materials and furniture, **First-Person Walk Mode** with a 1:1 courtyard neighborhood exterior, and a lazy-loaded `2K/4K` WebGPU Path-Tracer with Intel Open Image Denoise (OIDN).
+
+**Live Demo:** https://edrantsan.github.io/my-apartment/
 
 ## Features
 
-- **2D Floorplan & Finishes Mode:** High-FPS SVG canvas (`requestAnimationFrame` Pan/Zoom, multi-touch pinch, infinite metric grid, LOD dimensions, Ruler 2.0 with corner/midpoint/edge snapping and smart alignment guides, SVG/PNG export).
+- **2D Floorplan & Finishes Mode:** High-FPS SVG canvas (`requestAnimationFrame` Pan/Zoom, multi-touch pinch, infinite metric grid, LOD dimensions, precision Ruler with corner/midpoint/edge snapping and smart alignment guides, SVG/PNG export).
 - **Interactive 3D Viewport:** On-demand rendering (`frameloop="demand"`), real-time solar trajectory simulator aligned to compass azimuth, cutaway walls (`120 cm` / `260 cm`), interactive 3D doors & appliances, GLB furniture models, lazy-loaded exterior courtyard neighborhood, and a toggleable `Shift+P` WebGL performance HUD.
-- **Walk Mode 2.0:** First-person navigation (`162 cm` eye level) with wall/shaft/closed-door/balcony-railing collision physics, built-in and persistent custom camera bookmarks, and mobile virtual thumbstick controls.
+- **First-Person Walk Mode:** Eye-level navigation (`162 cm`) with wall/shaft/closed-door/balcony-railing collision physics, built-in and persistent custom camera bookmarks, and mobile virtual thumbstick controls.
 - **GPU Path-Tracing Photo Render:** Lazy-loaded `WebGPUPathTracer` + OIDN denoiser (`0 KB` initial bundle impact) with automatic high-resolution WebGL fallback, `HD / Full HD / 2K / 4K` presets, live sample progress tracking, and PNG export.
 
 ## Tech Stack
@@ -45,4 +47,4 @@ Search engine indexing is disabled by default (`<meta name="robots" content="noi
 
 ## License
 
-The source code in this repository is licensed under the [MIT License](LICENSE). Third-party 3D models, textures, and album artwork included for personal visualization remain the property of their respective copyright holders and are not covered by the MIT license.
+The source code in this repository is licensed under the [MIT License](LICENSE). Open-source binary components and public-domain assets (Google Draco, Intel OIDN weights, Poly Haven CC0 textures) are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Third-party 3D models, textures, and album artwork included for personal visualization remain the property of their respective copyright holders and are not covered by the MIT license.
